@@ -64,6 +64,7 @@ function Bid({ userId, propsitemId }) {
   useEffect(() => {
     socket.on('getbid', (data) => {
       const bidData = data.bid;
+      console.log("data",data);
       setBids(prev => {
         const updated = [bidData, ...prev.filter(b => b._id !== bidData._id)];
         return updated.slice(0, 5);
