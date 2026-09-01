@@ -70,7 +70,7 @@ function Bid({ userId, propsitemId }) {
         return updated.slice(0, 5);
       });
       // setCp(data.currentPrice);
-      setCp(data.amount);
+      setCp(bidData.amount);
       if(listData!=null)
       {listData.bid_interval=data.bidInterval;
       }
