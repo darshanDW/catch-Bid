@@ -69,7 +69,8 @@ function Bid({ userId, propsitemId }) {
         const updated = [bidData, ...prev.filter(b => b._id !== bidData._id)];
         return updated.slice(0, 5);
       });
-      setCp(data.currentPrice);
+      // setCp(data.currentPrice);
+      setCp(data.amount);
       if(listData!=null)
       {listData.bid_interval=data.bidInterval;
       }
