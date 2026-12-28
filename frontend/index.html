@@ -11,5 +11,73 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <script type="application/json" data-walk-me-tour>
+{
+  "origin": "https://catch-bid.vercel.app",
+  "tours": [
+    {
+      "version": 1,
+      "title": "show how to create a new auction",
+      "steps": [
+        {
+          "title": "Start creating a new auction",
+          "body": "Click the \"CreateAuction\" link to open the auction creation form.",
+          "anchors": [
+            "li:nth-of-type(2) > a"
+          ],
+          "url": "https://catch-bid.vercel.app/",
+          "confidence": "human"
+        },
+        {
+          "title": "Enter item name",
+          "body": "Type the name of the item you want to auction into the Name of item field.",
+          "anchors": [
+            "div:nth-of-type(1) > input"
+          ],
+          "url": "https://catch-bid.vercel.app/create-auction",
+          "confidence": "human"
+        },
+        {
+          "title": "Enter starting price",
+          "body": "Input the starting price for the auction.",
+          "anchors": [
+            "div:nth-of-type(2) > input"
+          ],
+          "url": "https://catch-bid.vercel.app/create-auction",
+          "confidence": "human"
+        },
+        {
+          "title": "Enter auction date",
+          "body": "Enter the auction date in the date input field.",
+          "anchors": [
+            "div:nth-of-type(3) > input"
+          ],
+          "url": "https://catch-bid.vercel.app/create-auction",
+          "confidence": "human"
+        },
+        {
+          "title": "Upload item image",
+          "body": "Select and upload a photo or file for the auction item using the file input field.",
+          "anchors": [
+            "div:nth-of-type(4) > input"
+          ],
+          "url": "https://catch-bid.vercel.app/create-auction",
+          "confidence": "human"
+        },
+        {
+          "title": "Submit auction",
+          "body": "Click the Upload button to create the auction.",
+          "anchors": [
+            "form > button"
+          ],
+          "url": "https://catch-bid.vercel.app/create-auction",
+          "confidence": "human"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="https://sprightly-dolphin-6b01e0.netlify.app/widget.js" data-inline-tour defer></script>
   </body>
 </html>
